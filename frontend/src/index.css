@@ -1,9 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
 * {
   margin: 0;
   padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-/* :root {} */
+:root {
+  --primary_color: #212A3A;
+  --secondery_color: #19978C;
+  --auth_button_color: #191e46;
+}
 
 /* @media (prefers-color-scheme: dark) {
   :root {
